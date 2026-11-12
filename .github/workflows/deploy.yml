@@ -30,7 +30,6 @@ jobs:
           context: .
           push: true
           tags: |
-            ${{ secrets.DOCKERHUB_USERNAME }}/graalvm:${{ steps.set-tags.outputs.SHORT_SHA }}
             ${{ secrets.DOCKERHUB_USERNAME }}/graalvm:latest
           sbom: true
           provenance: true
